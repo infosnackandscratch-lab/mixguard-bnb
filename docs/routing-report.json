@@ -1,0 +1,907 @@
+{
+  "generatedAt": "2026-12-21T12:49:41.772Z",
+  "network": "BNB Smart Chain",
+  "transport": "nym-socks5",
+  "samples": 5,
+  "flows": [
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5212.1
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 24.8
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5575.5
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 30.8
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5414.5
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 25.4
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4863
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 28.2
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5338.3
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 28.7
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5163.2
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 28.3
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5582.9
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 31.1
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5488
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 40.4
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5284.7
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 34.1
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4907.6
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 33.5
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5764.4
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 251.5
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5278
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 49.5
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4965.3
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 102.8
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4805.8
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 26.6
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5115.3
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 38.8
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4930.4
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 37.5
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5164.5
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 38.7
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5155.1
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 26.3
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 7272.2
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 29.6
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5522.7
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "bsc-dataseed.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 235
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "api.coingecko.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1817.7
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "api.coingecko.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 41.3
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "api.coingecko.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1797.2
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "api.coingecko.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 39.8
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "api.coingecko.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1757.8
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "api.coingecko.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 37.4
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "api.coingecko.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1448.3
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "api.coingecko.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 43.8
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "api.coingecko.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1393
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "api.coingecko.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 41.2
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5594.7
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 249.8
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5435.7
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 38.8
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5327.4
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 32.6
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5552.6
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 250.6
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5699
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 242.5
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5321.6
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 243.6
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5618.6
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 42.1
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 6003.7
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 33.3
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5683.8
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 247.7
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "mixnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5061.2
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "route": "clearnet",
+      "host": "opbnb-mainnet-rpc.bnbchain.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 38
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1343.8
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 44.6
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1814.1
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 45
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1645.2
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 53.3
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1972.4
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 51.7
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1599.2
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 43.4
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1563.6
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 56.2
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1403.7
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 37.2
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1743.6
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 31.6
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1643.5
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 32.3
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "mixnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1684
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "route": "clearnet",
+      "host": "bsc-testnet-rpc.publicnode.com",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 40.3
+    },
+    {
+      "label": "echo:source-ip",
+      "route": "mixnet",
+      "host": "api.ipify.org",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1624.6
+    },
+    {
+      "label": "echo:source-ip",
+      "route": "clearnet",
+      "host": "api.ipify.org",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 63.2
+    }
+  ],
+  "coverage": {
+    "appFlows": 46,
+    "mixnet": 46,
+    "clearnetApp": 0,
+    "baselineFlows": 46,
+    "coveragePct": 100
+  },
+  "clearnetExceptions": [
+    {
+      "what": "baseline clearnet requests (RPC + echo + price API)",
+      "reason": "baseline comparison for the routing report"
+    },
+    {
+      "what": "nym-socks5-client -> Nym entry gateway (outside this process)",
+      "reason": "the mixnet client itself must reach a gateway over the clearnet; it is the mixnet's own entry point, not application traffic"
+    }
+  ],
+  "ip": {
+    "viaMixnet": "185.100.84.186",
+    "direct": "x.x.x.x (local address hidden)",
+    "differ": true,
+    "echoUrl": "https://api.ipify.org?format=json"
+  },
+  "bypass": {
+    "guardStrict": true,
+    "selfTest": {
+      "directConnectBlocked": true,
+      "dnsLookupBlocked": true,
+      "udpBlocked": true
+    },
+    "realViolations": 0,
+    "violations": []
+  },
+  "latency": [
+    {
+      "label": "rpc:eth_blockNumber",
+      "mixMedianMs": 5338.4,
+      "clearMedianMs": 28.3,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 5310.1
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "mixMedianMs": 5284.9,
+      "clearMedianMs": 33.6,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 5251.3
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "mixMedianMs": 5115.5,
+      "clearMedianMs": 49.6,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 5065.9
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "mixMedianMs": 5164.6,
+      "clearMedianMs": 37.6,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 5127
+    },
+    {
+      "label": "api:price-feed",
+      "mixMedianMs": 1757.9,
+      "clearMedianMs": 41.2,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 1716.7
+    },
+    {
+      "label": "opbnb-mainnet:eth_blockNumber",
+      "mixMedianMs": 5552.7,
+      "clearMedianMs": 242.6,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 5310.1
+    },
+    {
+      "label": "opbnb-mainnet:eth_chainId(204)",
+      "mixMedianMs": 5618.7,
+      "clearMedianMs": 42.1,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 5576.6
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_blockNumber",
+      "mixMedianMs": 1645.3,
+      "clearMedianMs": 45,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 1600.3
+    },
+    {
+      "label": "bnb-smart-chain-testnet:eth_chainId(97)",
+      "mixMedianMs": 1643.6,
+      "clearMedianMs": 37.3,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 1606.3
+    }
+  ],
+  "notes": []
+}

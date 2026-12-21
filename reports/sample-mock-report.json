@@ -1,0 +1,533 @@
+{
+  "generatedAt": "2026-12-21T13:58:55.251Z",
+  "network": "MOCK BSC (local test servers, NOT real Nym traffic)",
+  "transport": "nym-socks5",
+  "samples": 5,
+  "flows": [
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 31
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 11.3
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 6.2
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 5
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 13.4
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 5.3
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.6
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 4.9
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.8
+    },
+    {
+      "label": "rpc:eth_blockNumber",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 4
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.2
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.5
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.3
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.6
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.2
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.3
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.5
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 2.9
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.3
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.2
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 3.6
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.2
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 3.7
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.3
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 3.9
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 5.8
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 3.7
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.3
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 3.9
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.4
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.1
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 10.8
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.5
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.9
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 4.5
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.9
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 5
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 4.3
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 3.9
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 3.8
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 2.5
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 2.6
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1.2
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 0.9
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 0.7
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 0.9
+    },
+    {
+      "label": "api:price-feed",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1.3
+    },
+    {
+      "label": "api:price-feed",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 0.8
+    },
+    {
+      "label": "echo:source-ip",
+      "route": "mixnet",
+      "host": "localhost",
+      "purpose": "app",
+      "ok": true,
+      "ms": 1.2
+    },
+    {
+      "label": "echo:source-ip",
+      "route": "clearnet",
+      "host": "localhost",
+      "purpose": "baseline",
+      "reason": "baseline latency/IP comparison for the routing report only; the app itself never uses this path",
+      "ok": true,
+      "ms": 0.8
+    }
+  ],
+  "coverage": {
+    "appFlows": 26,
+    "mixnet": 26,
+    "clearnetApp": 0,
+    "baselineFlows": 26,
+    "coveragePct": 100
+  },
+  "clearnetExceptions": [
+    {
+      "what": "baseline clearnet requests (RPC + echo + price API)",
+      "reason": "baseline comparison for the routing report"
+    },
+    {
+      "what": "nym-socks5-client -> Nym entry gateway (outside this process)",
+      "reason": "the mixnet client itself must reach a gateway over the clearnet; it is the mixnet's own entry point, not application traffic"
+    }
+  ],
+  "ip": {
+    "viaMixnet": "127.0.0.2",
+    "direct": "127.0.0.1",
+    "differ": true,
+    "echoUrl": "http://localhost:33703/echo"
+  },
+  "bypass": {
+    "guardStrict": true,
+    "selfTest": {
+      "directConnectBlocked": true,
+      "dnsLookupBlocked": true,
+      "udpBlocked": true
+    },
+    "realViolations": 0,
+    "violations": []
+  },
+  "latency": [
+    {
+      "label": "rpc:eth_blockNumber",
+      "mixMedianMs": 6.2,
+      "clearMedianMs": 5.1,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 1.1
+    },
+    {
+      "label": "rpc:eth_getBalance",
+      "mixMedianMs": 4.3,
+      "clearMedianMs": 3.3,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 1
+    },
+    {
+      "label": "rpc:eth_call(balanceOf)",
+      "mixMedianMs": 3.8,
+      "clearMedianMs": 3.4,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 0.4
+    },
+    {
+      "label": "rpc:eth_gasPrice",
+      "mixMedianMs": 4.5,
+      "clearMedianMs": 4,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 0.5
+    },
+    {
+      "label": "api:price-feed",
+      "mixMedianMs": 1.2,
+      "clearMedianMs": 0.9,
+      "mixOk": 5,
+      "clearOk": 5,
+      "samples": 5,
+      "overheadMs": 0.3
+    }
+  ],
+  "notes": [
+    "SAMPLE ONLY: produced against local mock servers with a mock SOCKS5 proxy that dials from 127.0.0.2. Run 'mixguard report' with nym-socks5-client for the real thing."
+  ]
+}
