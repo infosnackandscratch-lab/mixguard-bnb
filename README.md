@@ -1,5 +1,7 @@
 # mixguard-bnb
 
+**Live:** [site](https://infosnackandscratch-lab.github.io/mixguard-bnb/) · [demo video](https://infosnackandscratch-lab.github.io/mixguard-bnb/demo.html) · [HackQuest](https://www.hackquest.io/projects/MixGuard-BNB-glXnXK) · [X post](https://x.com/Nulltracelabs/status/2135044587081355773)
+
 BNB Chain wallet/agent RPC client that sends **all** traffic through the [Nym mixnet](https://nym.com/docs/developers/clients/socks5), fails closed on accidental leaks, and writes the routing report the BNB Chain Privacy Hackathon (Nym track) asks for.
 
 ~~~bash
@@ -21,7 +23,7 @@ console.log(await m.rpc.blockNumber());
 await fetch("https://example.com");              // throws BypassBlocked instead of leaking your IP
 ~~~
 
-Design: see ../SPEC.md. Signing is out of scope on purpose (feed pre-signed raw txs to broadcast); no keys ever enter the tool.
+Design: see [src/guard.ts](src/guard.ts), [src/transports.ts](src/transports.ts) and the [routing report](reports/routing-report.md). Signing is out of scope on purpose (feed pre-signed raw txs to broadcast); no keys ever enter the tool.
 
 ## Networks
 
